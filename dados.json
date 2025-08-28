@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "cpf": 12345678900,
+        "nome": "Guilherme",
+        "sobrenome": "Fujita",
+        "cidade": "São Paulo",
+        "pais": "Brasil",
+        "link": "https://www.ozzy.com/",
+        "imagem": "<img src='img/ozzy.jpg' width='200px'>"
+    },
+    {
+        "id": 2,
+        "cpf": 98765432100,
+        "nome": "Ronaldo",
+        "sobrenome": "Lucas Jatos",
+        "cidade": "Anta Gorda",
+        "pais": "Brasil",
+        "link": "https://www.metallica.com/",
+        "imagem": "<img src='img/metallica.jpg' width='200px'>"
+    },
+    {
+        "id": 3,
+        "cpf": 13243546576,
+        "nome": "Ozzy",
+        "sobrenome": "Esbórnia",
+        "cidade": "Pau Grande",
+        "pais": "Brasil",
+        "link": "https://www.blacksabbath.com/",
+        "imagem": "<img src='img/blackSabbath.jpg' width='200px'>"  
+    }
+]
